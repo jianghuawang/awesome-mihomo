@@ -12,7 +12,10 @@ The following is list of currently activate
 4. [GUI for Clash](https://github.com/GUI-for-Cores/GUI.for.Clash)
 5. [clash-nyanpasu](https://github.com/libnyanpasu/clash-nyanpasu)
 6. [ShellCrash](https://github.com/juewuy/ShellCrash)
-   - NO GUI support 
+   - NO GUI support
+  
+   ##   Windows   Client
+   1.   [HiProx](https://github.com/LeemonWorks/HiProx)   -   Stability-first   Mihomo   client   for   Windows   x64;   does   not   switch   lines   on   latency   jitter,   only   after   three   consecutive   probe   failures   with   backup   verification.
 
 
 ## Cross-platform Dashboard
